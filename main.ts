@@ -1,7 +1,10 @@
 // One Bold Line: Crypto and AI Predictions for 2027 — make.fun entry (program/v1).
-// Deterministic, no network, no randomness, no timestamps.
-// Writes one line to /output/entry.txt (falls back to ./output/entry.txt
-// when /output is not writable, e.g. local testing outside the sandbox).
+// Deterministic, no network, no randomness, no timestamps, no input.
+// Writes exactly one line to /output/entry.txt (gate: 1–200 UTF-8 characters;
+// the line below is 128 characters), falling back to ./output/entry.txt
+// only when /output is not writable, e.g. local testing outside the sandbox.
+// The line: a checkable 2027 call — the first AI that audits its own smart
+// contracts prevents a $1 billion hack, and takes its fee in the tokens it saved.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
